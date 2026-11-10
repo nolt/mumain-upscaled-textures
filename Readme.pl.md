@@ -3,7 +3,7 @@
 *[English version](README.md)*
 
 Powiększone tekstury dla klienta gry [MuMain](https://github.com/sven-n/MuMain):
-7388 plików OZJ/OZT z katalogu `Data/` klienta, z tego 7271 w skali ×4 i 117 w skali ×2.
+7591 plików OZJ/OZT z katalogu `Data/` klienta, wszystkie w skali ×4.
 Obejmują świat, potwory, postacie, przedmioty, efekty i interfejs. Repozytorium jest
 nakładką: zawiera tylko powiększone pliki, a całą resztę klient bierze z własnych kopii.
 
@@ -20,8 +20,9 @@ pomija tę paczkę; do niego służy wydanie v1.0, którego pliki nadpisują te 
 
 Tekstury powstały z oryginalnych plików gry z katalogu `Data/` w MuMain. Tekstury
 świata, modeli i efektów nie zależą od interfejsu. Tekstury z `Interface/` rysują
-oba motywy RmlUi (`legacy` korzysta z większości, `modern` z mniejszej części)
-oraz te części interfejsu, których jeszcze nie przeniesiono do RmlUi.
+motywy RmlUi (`legacy` korzysta z większości, `modern` z mniejszej części,
+`classic` z własnych grafik w `Interface/Classic/`) oraz te części interfejsu,
+których jeszcze nie przeniesiono do RmlUi.
 
 ## Instalacja
 
@@ -36,7 +37,7 @@ oraz te części interfejsu, których jeszcze nie przeniesiono do RmlUi.
 i uruchom grę ponownie.
 Potem folder można usunąć.
 
-Powiększone pliki zajmują około 2,8 GB na dysku i potrzebują odpowiednio więcej
+Powiększone pliki zajmują około 4,3 GB na dysku i potrzebują odpowiednio więcej
 pamięci karty graficznej niż oryginały.
 
 ## Jak to działa
@@ -55,9 +56,9 @@ usuwając `Data/TexturePacks/Upscaled/Interface/`.
 
 ## Czego nie powiększono
 
-93 pliki zostały w oryginale: płótna, po których klient rysuje, oświetlenie terenu,
-pliki za duże na dawny limit klienta 1024 px oraz pliki, których program do
-powiększania nie potrafi odczytać. Pełna lista z powodami jest w
+68 plików zostało w oryginale: płótna, po których klient rysuje, oświetlenie terenu,
+pliki już w oryginale większe niż limit klienta 1024 px oraz pliki, których program
+do powiększania nie potrafi odczytać. Pełna lista z powodami jest w
 [docs/not-upscaled.pl.md](docs/not-upscaled.pl.md).
 
 ## Jak powstały tekstury
@@ -65,12 +66,14 @@ powiększania nie potrafi odczytać. Pełna lista z powodami jest w
 Każdy plik został zdekodowany, powiększony modelem ESRGAN i zapisany z powrotem
 w oryginalnym formacie, z dodanym znacznikiem:
 
-- **Świat, modele, efekty, przedmioty** (6406 plików): `4x-UltraSharp`, autor Kim2091.
-- **Interfejs** (`Interface`, `Logo`, `Local`, `InGameShopBanner`, 982 pliki):
+- **Świat, modele, efekty, przedmioty** (6444 pliki): `4x-UltraSharp`, autor Kim2091.
+- **Interfejs** (`Interface`, `Logo`, `Local`, `InGameShopBanner`, 1147 plików):
   `4x_foolhardy_Remacri`, autor FoolhardyVEVO.
 
-Pliki, które w skali ×4 przekroczyłyby dawny limit klienta 1024 px, powiększono ×2.
-Od MuMain PR 758 limit wynosi skalę razy 1024 px.
+Klient przyjmuje oznaczoną teksturę do rozmiaru skali razy 1024 px na bok
+(MuMain PR 758), więc każdy plik mieści się w ×4; największe, np. minimapy, mają
+4096 px. Do v1.1 limit wynosił 1024 px, więc 117 plików miało ×2, a 25 nie było
+powiększonych; od v1.2 wszystkie mają ×4.
 
 ## Licencja
 

@@ -23,9 +23,9 @@ The textures were produced with these models:
 
 CC BY-NC-SA 4.0: https://creativecommons.org/licenses/by-nc-sa/4.0/
 
-Changes made: every texture was upscaled ×4 (or ×2 where ×4 would exceed
-1024 px), re-encoded in its original OZJ/OZT format, and marked with a scale
-marker in the first four bytes of the header.
+Changes made: every texture was upscaled ×4, re-encoded in its original
+OZJ/OZT format, and marked with a scale marker in the first four bytes of the
+header.
 
 NON-COMMERCIAL USE ONLY. The files are provided as is, without warranty of any
 kind.

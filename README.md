@@ -3,7 +3,7 @@
 *[Wersja polska](Readme.pl.md)*
 
 Upscaled textures for the [MuMain](https://github.com/sven-n/MuMain) game client:
-7388 OZJ/OZT files from the client's `Data/` folder, 7271 of them at ×4 and 117 at ×2.
+7591 OZJ/OZT files from the client's `Data/` folder, all of them at ×4.
 They cover the world, monsters, players, items, effects and the UI. The repository is
 an overlay: it holds only the upscaled files, and the client keeps using its own
 copies of everything else.
@@ -22,8 +22,9 @@ overwrite those in `Data/`.
 
 The textures are made from the original game files in MuMain's `Data/` folder.
 World, model and effect textures do not depend on the UI. The `Interface/`
-textures are drawn by both RmlUi themes (`legacy` uses most of them, `modern` fewer)
-and by the parts of the UI not yet moved to RmlUi.
+textures are drawn by the RmlUi themes (`legacy` uses most of them, `modern` fewer,
+`classic` its own art in `Interface/Classic/`) and by the parts of the UI not yet
+moved to RmlUi.
 
 ## Installing
 
@@ -37,7 +38,7 @@ and by the parts of the UI not yet moved to RmlUi.
 To go back to the original textures, choose **Original** there and restart the
 game. The folder can then be deleted.
 
-The upscaled files take about 2.8 GB on disk and need correspondingly more video
+The upscaled files take about 4.3 GB on disk and need correspondingly more video
 memory than the originals.
 
 ## How it works
@@ -55,9 +56,9 @@ original UI by deleting `Data/TexturePacks/Upscaled/Interface/`.
 
 ## What is not upscaled
 
-93 files stay original: canvases the client draws into, terrain lighting, files
-that were too large for the client's former 1024 px limit and files the upscaler
-cannot read.
+68 files stay original: canvases the client draws into, terrain lighting, files
+already larger than the client's 1024 px limit for an original and files the
+upscaler cannot read.
 The full list with reasons is in [docs/not-upscaled.md](docs/not-upscaled.md).
 
 ## How the textures were made
@@ -65,12 +66,14 @@ The full list with reasons is in [docs/not-upscaled.md](docs/not-upscaled.md).
 Each file was decoded, upscaled with an ESRGAN model and written back in its
 original format, with the marker added:
 
-- **World, models, effects, items** (6406 files): `4x-UltraSharp` by Kim2091.
-- **UI** (`Interface`, `Logo`, `Local`, `InGameShopBanner`, 982 files):
+- **World, models, effects, items** (6444 files): `4x-UltraSharp` by Kim2091.
+- **UI** (`Interface`, `Logo`, `Local`, `InGameShopBanner`, 1147 files):
   `4x_foolhardy_Remacri` by FoolhardyVEVO.
 
-Files that would have exceeded the client's former 1024 px limit at ×4 were
-upscaled ×2 instead. Since MuMain PR 758 the limit is the scale times 1024 px.
+The client accepts a marked texture up to its scale times 1024 px per side
+(MuMain PR 758), so every file fits at ×4; the largest, such as the mini maps,
+are 4096 px. Up to v1.1 the limit was 1024 px, so 117 files were ×2 and 25 were
+not upscaled; v1.2 makes all of them ×4.
 
 ## License
 

@@ -2,7 +2,7 @@
 
 *[English version](not-upscaled.md)*
 
-93 z 7481 plików OZJ/OZT klienta nie ma w tym repozytorium. Klient dalej używa
+68 z 7659 plików OZJ/OZT klienta nie ma w tym repozytorium. Klient dalej używa
 własnych kopii, więc niczego nie brakuje.
 
 ## Celowo w oryginale (55)
@@ -71,42 +71,16 @@ powiększona kopia nic nie daje.
   - `Data/World82/TerrainLight.OZJ`
   - `Data/World9/TerrainLight.OZJ`
 
-## Za duże (29)
+## Za duże (4)
 
-Gdy powstawały te tekstury, klient wczytywał tekstury do 1024 px na bok, a te
-pliki mają już co najmniej połowę tego, więc nie mieściło się nawet ×2. Od MuMain
-PR 758 klient przyjmuje oznaczoną teksturę do skali razy 1024 px, więc kolejna
-wersja tej paczki może je powiększyć.
+Te pliki już w oryginale mają ponad 1024 px szerokości. Klient przyjmuje
+oznaczoną teksturę do rozmiaru skali razy 1024 px (MuMain PR 758), więc nie
+mieści się nawet ×2. Pozostałe 25 plików z tej listy jest od v1.2 powiększonych ×4.
 
-- `Data/Effect/lavagiantBa_e.OZJ`
-- `Data/Interface/InGameShop/Ingame_Shopback.OZJ`
 - `Data/Monster/giantmemud_sc.OZJ`
 - `Data/Monster/icewalker_sc.OZJ`
 - `Data/Monster/serufan_sc.OZJ`
 - `Data/Monster/strangerabbit_sc.OZJ`
-- `Data/NPC/magicstore_sc.OZJ`
-- `Data/Skill/null.OZJ`
-- `Data/World1/mini_map.OZT`
-- `Data/World11/mini_map.OZT`
-- `Data/World2/mini_map.OZT`
-- `Data/World3/mini_map.OZT`
-- `Data/World32/mini_map.OZT`
-- `Data/World34/mini_map.OZT`
-- `Data/World35/mini_map.OZT`
-- `Data/World38/mini_map.OZT`
-- `Data/World39/mini_map.OZT`
-- `Data/World4/mini_map.OZT`
-- `Data/World42/mini_map.OZT`
-- `Data/World5/mini_map.OZT`
-- `Data/World52/mini_map.OZT`
-- `Data/World57/mini_map.OZT`
-- `Data/World58/mini_map.OZT`
-- `Data/World64/mini_map.OZT`
-- `Data/World78/bg_b_05.OZJ`
-- `Data/World8/mini_map.OZT`
-- `Data/World81/mini_map.OZT`
-- `Data/World82/mini_map.OZT`
-- `Data/World9/mini_map.OZT`
 
 ## Dane TGA w pliku OZJ (8)
 
